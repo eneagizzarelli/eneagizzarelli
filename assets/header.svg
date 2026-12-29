@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-label="Enea Gizzarelli, Cybersecurity Engineer, Turin, Italy">
+<style>
+.p{stroke-dasharray:26 600;stroke-dashoffset:26;opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.p{opacity:1;animation:run 6s linear infinite}
+.n{animation:glow 6s ease-in-out infinite}
+@keyframes run{0%{stroke-dashoffset:26}60%,100%{stroke-dashoffset:-400}}
+@keyframes glow{0%,45%,100%{fill:#0e1318}55%{fill:#6fd3c1}}}
+</style>
+<rect x=".5" y=".5" width="839" height="239" rx="14" fill="#0e1318" stroke="#26323d"/>
+<g fill="none" stroke="#26323d" stroke-width="1.5"><path d="M840 44H640L600 84H520"/><path d="M840 78H668L620 126H560"/><path d="M840 112H700L664 148H590"/><path d="M840 146H724L690 180H630"/><path d="M840 180H752L728 204H680"/></g>
+<g fill="none" stroke="#6fd3c1" stroke-width="2" stroke-linecap="round"><path class="p" style="animation-delay:0s" d="M840 44H640L600 84H520"/><path class="p" style="animation-delay:0.9s" d="M840 78H668L620 126H560"/><path class="p" style="animation-delay:1.8s" d="M840 112H700L664 148H590"/><path class="p" style="animation-delay:2.7s" d="M840 146H724L690 180H630"/><path class="p" style="animation-delay:3.6s" d="M840 180H752L728 204H680"/></g>
+<g stroke="#6fd3c1" stroke-width="1.5" fill="#0e1318"><circle class="n" style="animation-delay:0s" cx="520" cy="84" r="4.5"/><circle class="n" style="animation-delay:0.9s" cx="560" cy="126" r="4.5"/><circle class="n" style="animation-delay:1.8s" cx="590" cy="148" r="4.5"/><circle class="n" style="animation-delay:2.7s" cx="630" cy="180" r="4.5"/><circle class="n" style="animation-delay:3.6s" cx="680" cy="204" r="4.5"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="44" y="118" font-size="50" font-weight="700" letter-spacing="-1" fill="#e8eef2">Enea Gizzarelli</text>
+<text x="46" y="158" font-size="25" fill="#6fd3c1">Cybersecurity Engineer</text>
+<text x="46" y="192" font-size="21" fill="#93a3b0">Turin, Italy</text></g>
+</svg>
